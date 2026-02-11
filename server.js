@@ -43,7 +43,7 @@ app.get('/collectible/:index', (req, res) => {
   const index = Number(req.params.index);
   const item = collectibles[index];
 
-  if (item) {
+  if (!item) {
     return res.send("Sorry this item is not found.");
   }
 
